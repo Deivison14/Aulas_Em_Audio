@@ -1,0 +1,5 @@
+Coloque os dois arquivos de áudio baixados dentro desta pasta (app/src/main/res/raw/) e renomeie-os para:
+- aula_01.mp3
+- aula_02.mp3
+
+Depois apague este arquivo .txt antes de compilar o projeto.
